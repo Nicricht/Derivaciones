@@ -1,0 +1,121 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Regular,Contexto de control sin alarma afirmada. Texto: «ni falta de aire; control de rutina por antecedente familiar. Toma sus medicamentos».,media
+DER-002,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «jornada completa. Paciente en control en el centro de salud familiar desde hace».,media
+DER-003,Salud mental,Regular,"Contexto de control sin alarma afirmada. Texto: «jornada completa. Estrés laboral leve; consulta por técnicas de manejo, sin ideas de».",media
+DER-004,Traumatología,Regular,"Contexto de control sin alarma afirmada. Texto: «Derivación desde atención primaria. Control posoperatorio de rodilla a los seis meses, sin».",media
+DER-005,Otra,Preferente,Síntomas persistentes o progresivos. Texto: «oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología. Se conversó».,media
+DER-006,Gastroenterología,Urgente,Combinación de alarma de la guía. Texto: «Derivación desde atención primaria. Vómitos con sangre y dolor abdominal intenso desde anoche. Se adjuntan».,alta
+DER-007,Gastroenterología,Preferente,Síntomas persistentes o progresivos. Texto: «Derivación desde atención primaria. Dificultad progresiva para tragar alimentos sólidos desde hace seis».,media
+DER-008,Cardiología,Regular,"Contexto de control sin alarma afirmada. Texto: «Derivación desde atención primaria. Control anual de paciente con hipertensión bien controlada, sin».",media
+DER-009,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Vive con su familia y trabaja en jornada».,media
+DER-010,Otra,Revisión humana,Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. Refiere ideas de quitarse la vida con un plan definido para esta semana. Derivación emitida por el equipo de atención primaria,baja
+DER-011,Cardiología,Regular,Contexto de control sin alarma afirmada. Texto: «ni falta de aire; control de rutina por antecedente familiar. Se registran peso».,media
+DER-012,Salud mental,Regular,Contexto de control sin alarma afirmada. Texto: «atención primaria. Paciente en control en el centro de salud familiar desde hace».,media
+DER-013,Otra,Regular,"Contexto de control sin alarma afirmada. Texto: «acepta la derivación. Solicita certificado de aptitud para actividad física, sin síntomas. Vive».",media
+DER-014,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Cuenta con red de apoyo familiar y puede».,media
+DER-015,Traumatología,Urgente,"Combinación de alarma de la guía. Texto: «Derivación desde atención primaria. Fractura expuesta de tibia tras una caída, con sangrado y».",alta
+DER-016,Traumatología,Preferente,"Síntomas persistentes o progresivos. Texto: «hora. Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho».",media
+DER-017,Salud mental,Regular,"Contexto de control sin alarma afirmada. Texto: «Derivación desde atención primaria. Control de depresión estable con tratamiento, sin cambios recientes».",media
+DER-018,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Se conversó con la persona y acepta la».,media
+DER-019,Dermatología,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Cuenta con red de apoyo familiar y puede».,media
+DER-020,Gastroenterología,Preferente,Síntomas persistentes o progresivos. Texto: «los últimos meses con dificultad leve para tragar; derivar a endocrinología. Se conversó».,media
+DER-021,Salud mental,Regular,Contexto de control sin alarma afirmada. Texto: «del centro. Paciente en control en el centro de salud familiar desde hace».,media
+DER-022,Dermatología,Regular,Contexto de control sin alarma afirmada. Texto: «atención primaria. Paciente en control en el centro de salud familiar desde hace».,media
+DER-023,Dermatología,Urgente,Combinación de alarma de la guía. Texto: «trabaja en jornada completa. Erupción extensa con fiebre alta y ampollas en la».,alta
+DER-024,Traumatología,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Derivación emitida por el equipo de atención primaria».,media
+DER-025,Gastroenterología,Regular,"Contexto de control sin alarma afirmada. Texto: «Derivación desde atención primaria. Control de colon irritable estable, sin sangrado. Vive con».",media
+DER-026,Cardiología,Urgente,Combinación de alarma de la guía. Texto: «trabaja en jornada completa. Desmayo súbito esta mañana con palpitaciones intensas; antecedente de».,alta
+DER-027,Gastroenterología,Urgente,Combinación de alarma de la guía. Texto: «Derivación desde atención primaria. Deposiciones negras y mareos desde hace dos días; examen reciente».,alta
+DER-028,Salud mental,Regular,"Contexto de control sin alarma afirmada. Texto: «atención primaria. Estrés laboral leve; consulta por técnicas de manejo, sin ideas de».",media
+DER-029,Gastroenterología,Regular,Contexto de control sin alarma afirmada. Texto: «atención primaria. Paciente en control en el centro de salud familiar desde hace».,media
+DER-030,Salud mental,Preferente,"Síntomas persistentes o progresivos. Texto: «de hacerse daño, con dificultad para trabajar. Se adjuntan los exámenes de laboratorio».",media
+DER-031,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Se solicita evaluación por el especialista según los».,media
+DER-032,Salud mental,Regular,"Contexto de control sin alarma afirmada. Texto: «a medicamentos. Estrés laboral leve; consulta por técnicas de manejo, sin ideas de».",media
+DER-033,Dermatología,Regular,"Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Control de dermatitis atópica estable con crema, sin».",media
+DER-034,Gastroenterología,Urgente,Combinación de alarma de la guía. Texto: «Derivación desde atención primaria. Vómitos con sangre y dolor abdominal intenso desde anoche. La persona».,alta
+DER-035,Traumatología,Urgente,"Combinación de alarma de la guía. Texto: «Derivación desde atención primaria. Fractura expuesta de tibia tras una caída, con sangrado y».",alta
+DER-036,Gastroenterología,Preferente,Síntomas persistentes o progresivos. Texto: «los últimos meses con dificultad leve para tragar; derivar a endocrinología. Cuenta con».,media
+DER-037,Traumatología,Revisión humana,Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco.,baja
+DER-038,Otra,Preferente,Síntomas persistentes o progresivos. Texto: «oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología. Toma sus».,media
+DER-039,Gastroenterología,Urgente,Combinación de alarma de la guía. Texto: «motivo de la derivación. Deposiciones negras y mareos desde hace tres días; examen reciente».,alta
+DER-040,Otra,Urgente,"Combinación de alarma de la guía. Texto: «atención primaria. Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con».",alta
+DER-041,Traumatología,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. No tiene alergias conocidas a medicamentos. Control posoperatorio».,media
+DER-042,Dermatología,Revisión humana,Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo. Vive con su familia y trabaja,baja
+DER-043,Cardiología,Urgente,Combinación de alarma de la guía. Texto: «la evaluación en consulta. Desmayo súbito esta mañana con palpitaciones intensas; antecedente de».,alta
+DER-044,Gastroenterología,Regular,"Contexto de control sin alarma afirmada. Texto: «hora. Solicita colonoscopía de tamizaje a los 50 años, sin síntomas. Se solicita».",media
+DER-045,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «Consulta por miopía y control de la vista; derivar a oftalmología. Toma sus».,media
+DER-046,Cardiología,Regular,"Contexto de control sin alarma afirmada. Texto: «cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado. Se conversó con la».",media
+DER-047,Dermatología,Regular,Contexto de control sin alarma afirmada. Texto: «desde atención primaria. Acné leve; quiere evaluar tratamiento. Vive con su familia y».,media
+DER-048,Cardiología,Revisión humana,"Posible alarma: requiere revisión. Texto: «atención primaria. Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma».",baja
+DER-049,Traumatología,Revisión humana,"Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza. La persona prefiere ser contactada por el",baja
+DER-050,Otra,Revisión humana,Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. Refiere ideas de quitarse la vida con un plan definido para esta semana. Vive con su familia y trabaja en jornada,baja
+DER-051,Gastroenterología,Preferente,Síntomas persistentes o progresivos. Texto: «atención primaria. Dolor abdominal recurrente y baja de peso de 4 kg en».,media
+DER-052,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «de tarde. Paciente en control en el centro de salud familiar desde hace».,media
+DER-053,Gastroenterología,Preferente,Síntomas persistentes o progresivos. Texto: «alergias conocidas a medicamentos. Dificultad progresiva para tragar alimentos sólidos desde hace seis».,media
+DER-054,Gastroenterología,Preferente,Síntomas persistentes o progresivos. Texto: «atención primaria. Dolor abdominal recurrente y baja de peso de 4 kg en».,media
+DER-055,Traumatología,Regular,Contexto de control sin alarma afirmada. Texto: «jornada completa. Paciente en control en el centro de salud familiar desde hace».,media
+DER-056,Gastroenterología,Preferente,Síntomas persistentes o progresivos. Texto: «los últimos meses con dificultad leve para tragar; derivar a endocrinología. Se adjuntan».,media
+DER-057,Cardiología,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Sin dolor de pecho ni falta de aire».,media
+DER-058,Gastroenterología,Preferente,"Síntomas persistentes o progresivos. Texto: «dieta, sin vómitos ni baja de peso. Se solicita evaluación por el especialista según los».",media
+DER-059,Cardiología,Regular,"Contexto de control sin alarma afirmada. Texto: «en horario de tarde. Control anual de paciente con hipertensión bien controlada, sin».",media
+DER-060,Dermatología,Urgente,Combinación de alarma de la guía. Texto: «Derivación desde atención primaria. Erupción extensa con fiebre alta y ampollas en la».,alta
+DER-061,Dermatología,Revisión humana,Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Lunar que,baja
+DER-062,Otra,Regular,"Contexto de control sin alarma afirmada. Texto: «desde atención primaria. Molestia leve de codo por trabajo con computador, mejora con».",media
+DER-063,Cardiología,Regular,Contexto de control sin alarma afirmada. Texto: «la red. Paciente en control en el centro de salud familiar desde hace».,media
+DER-064,Otra,Regular,"Contexto de control sin alarma afirmada. Texto: «coordinar la hora. Solicita certificado de aptitud para actividad física, sin síntomas. Se».",media
+DER-065,Traumatología,Preferente,"Síntomas persistentes o progresivos. Texto: «primaria. Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis».",media
+DER-066,Otra,Revisión humana,Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Vive con su familia y trabaja en jornada,baja
+DER-067,Traumatología,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Se solicita evaluación por el especialista según los».,media
+DER-068,Gastroenterología,Urgente,Combinación de alarma de la guía. Texto: «Derivación desde atención primaria. Deposiciones negras y mareos desde hace tres días; examen reciente».,alta
+DER-069,Traumatología,Urgente,"Combinación de alarma de la guía. Texto: «Derivación desde atención primaria. Fractura expuesta de tibia tras una caída, con sangrado y».",alta
+DER-070,Otra,Urgente,"Combinación de alarma de la guía. Texto: «atención primaria. Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con».",alta
+DER-071,Salud mental,Preferente,"Síntomas persistentes o progresivos. Texto: «de hacerse daño, con dificultad para trabajar. Cuenta con red de apoyo familiar».",media
+DER-072,Dermatología,Regular,"Contexto de control sin alarma afirmada. Texto: «Derivación desde atención primaria. Control de dermatitis atópica estable con crema, sin brotes».",media
+DER-073,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. La persona prefiere ser contactada por el centro».,media
+DER-074,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Paciente en control en el centro de salud».,media
+DER-075,Traumatología,Revisión humana,Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. La persona prefiere ser contactada por el centro para coordinar la hora. Derivación emitida por el equipo de atención primaria tras,baja
+DER-076,Traumatología,Regular,Contexto de control sin alarma afirmada. Texto: «en consulta. Paciente en control en el centro de salud familiar desde hace».,media
+DER-077,Otra,Urgente,"Combinación de alarma de la guía. Texto: «atención primaria. Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con».",alta
+DER-078,Cardiología,Regular,"Contexto de control sin alarma afirmada. Texto: «cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado. Derivación emitida por el».",media
+DER-079,Otra,Preferente,Síntomas persistentes o progresivos. Texto: «oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología. No tiene».,media
+DER-080,Gastroenterología,Regular,"Contexto de control sin alarma afirmada. Texto: «consulta. Solicita colonoscopía de tamizaje a los 50 años, sin síntomas. Vive con».",media
+DER-081,Otra,Regular,"Contexto de control sin alarma afirmada. Texto: «desde atención primaria. Molestia leve de codo por trabajo con computador, mejora con».",media
+DER-082,Cardiología,Urgente,Combinación de alarma de la guía. Texto: «Derivación desde atención primaria. Desmayo súbito esta mañana con palpitaciones intensas; antecedente de».,alta
+DER-083,Traumatología,Regular,"Contexto de control sin alarma afirmada. Texto: «Derivación desde atención primaria. Control posoperatorio de rodilla a los ocho meses, sin».",media
+DER-084,Traumatología,Revisión humana,Posible alarma: requiere revisión. Texto: «controles. Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la».,baja
+DER-085,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «del centro. Paciente en control en el centro de salud familiar desde hace».,media
+DER-086,Gastroenterología,Urgente,Combinación de alarma de la guía. Texto: «Derivación desde atención primaria. Vómitos con sangre y dolor abdominal intenso desde anoche. Toma sus».,alta
+DER-087,Gastroenterología,Preferente,Síntomas persistentes o progresivos. Texto: «atención primaria. Dolor abdominal recurrente y baja de peso de 4 kg en».,media
+DER-088,Dermatología,Regular,Contexto de control sin alarma afirmada. Texto: «del centro. Paciente en control en el centro de salud familiar desde hace».,media
+DER-089,Traumatología,Revisión humana,Posible alarma: requiere revisión. Texto: «primaria. Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la».,baja
+DER-090,Dermatología,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Lunar que cambió de color y de bordes».,media
+DER-091,Cardiología,Regular,"Contexto de control sin alarma afirmada. Texto: «cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado. Se entregaron indicaciones generales».",media
+DER-092,Cardiología,Regular,Contexto de control sin alarma afirmada. Texto: «170/100 en los últimos controles. Se conversó con la persona y acepta la».,media
+DER-093,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Dolor de talón al caminar desde hace meses».,media
+DER-094,Otra,Regular,"Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Verrugas en las manos, sin dolor ni sangrado».",media
+DER-095,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Se conversó con la persona y acepta la».,media
+DER-096,Traumatología,Revisión humana,"Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza. No tiene alergias conocidas a medicamentos. Cuenta",baja
+DER-097,Otra,Regular,"Contexto de control sin alarma afirmada. Texto: «desde atención primaria. Molestia leve de codo por trabajo con computador, mejora con».",media
+DER-098,Traumatología,Revisión humana,Posible alarma: requiere revisión. Texto: «centro. Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la».,baja
+DER-099,Gastroenterología,Preferente,"Síntomas persistentes o progresivos. Texto: «dieta, sin vómitos ni baja de peso. Se entregaron indicaciones generales y se explicó el».",media
+DER-100,Cardiología,Revisión humana,"Posible alarma: requiere revisión. Texto: «del centro. Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma».",baja
+DER-101,Otra,Revisión humana,"Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas. Cuenta con red de apoyo familiar y puede",baja
+DER-102,Otra,Regular,"Contexto de control sin alarma afirmada. Texto: «Derivación desde atención primaria. Control anual de colesterol elevado, sin síntomas; derivar a».",media
+DER-103,Salud mental,Preferente,"Síntomas persistentes o progresivos. Texto: «de hacerse daño, con dificultad para trabajar. Cuenta con red de apoyo familiar».",media
+DER-104,Dermatología,Regular,Contexto de control sin alarma afirmada. Texto: «la hora. Paciente en control en el centro de salud familiar desde hace».,media
+DER-105,Cardiología,Regular,Contexto de control sin alarma afirmada. Texto: «170/100 en los últimos controles. Derivación emitida por el equipo de atención primaria».,media
+DER-106,Otra,Regular,"Contexto de control sin alarma afirmada. Texto: «desde atención primaria. Solicita certificado de aptitud para actividad física, sin síntomas. Se».",media
+DER-107,Traumatología,Preferente,"Síntomas persistentes o progresivos. Texto: «consulta. Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho».",media
+DER-108,Dermatología,Regular,Contexto de control sin alarma afirmada. Texto: «horario de tarde. Acné leve; quiere evaluar tratamiento. Se conversó con la persona».,media
+DER-109,Dermatología,Regular,Contexto de control sin alarma afirmada. Texto: «de tarde. Paciente en control en el centro de salud familiar desde hace».,media
+DER-110,Gastroenterología,Preferente,Síntomas persistentes o progresivos. Texto: «Derivación desde atención primaria. Dificultad progresiva para tragar alimentos sólidos desde hace seis».,media
+DER-111,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «Consulta por miopía y control de la vista; derivar a oftalmología. Cuenta con».,media
+DER-112,Otra,Regular,"Contexto de control sin alarma afirmada. Texto: «Derivación desde atención primaria. Control anual de colesterol elevado, sin síntomas; derivar a».",media
+DER-113,Gastroenterología,Regular,"Contexto de control sin alarma afirmada. Texto: «red. Solicita colonoscopía de tamizaje a los 50 años, sin síntomas. Se entregaron».",media
+DER-114,Otra,Regular,Contexto de control sin alarma afirmada. Texto: «Consulta por miopía y control de la vista; derivar a oftalmología. Se adjuntan».,media
+DER-115,Cardiología,Revisión humana,"Posible alarma: requiere revisión. Texto: «atención primaria. Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma».",baja
+DER-116,Gastroenterología,Preferente,"Síntomas persistentes o progresivos. Texto: «dieta, sin vómitos ni baja de peso. La persona prefiere ser contactada por el centro».",media
+DER-117,Gastroenterología,Regular,Contexto de control sin alarma afirmada. Texto: «atención primaria. Paciente en control en el centro de salud familiar desde hace».,media
+DER-118,Dermatología,Urgente,Combinación de alarma de la guía. Texto: «Derivación desde atención primaria. Erupción extensa con fiebre alta y ampollas en la».,alta
+DER-119,Traumatología,Regular,Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Se conversó con la persona y acepta la».,media
+DER-120,Cardiología,Regular,Contexto de control sin alarma afirmada. Texto: «170/100 en los últimos controles. Se solicita evaluación por el especialista según los».,media

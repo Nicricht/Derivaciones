@@ -1,0 +1,326 @@
+{
+  "nlp": {
+    "n": 40,
+    "especialidad": 0.8,
+    "exactitud_urgencia": 0.725,
+    "urgente_a_regular": 0,
+    "captura_segura_urgente": 1.0,
+    "revision_humana": 0.125,
+    "matriz": {
+      "Urgente": {
+        "Urgente": 6,
+        "Revisión humana": 2
+      },
+      "Preferente": {
+        "Preferente": 6,
+        "Regular": 5,
+        "Revisión humana": 3
+      },
+      "Regular": {
+        "Regular": 17,
+        "Preferente": 1
+      }
+    }
+  },
+  "baseline": {
+    "n": 40,
+    "especialidad": 0.8,
+    "exactitud_urgencia": 0.575,
+    "urgente_a_regular": 1,
+    "captura_segura_urgente": 0.875,
+    "revision_humana": 0.0,
+    "matriz": {
+      "Urgente": {
+        "Urgente": 7,
+        "Regular": 1
+      },
+      "Preferente": {
+        "Preferente": 4,
+        "Regular": 5,
+        "Urgente": 5
+      },
+      "Regular": {
+        "Regular": 12,
+        "Urgente": 5,
+        "Preferente": 1
+      }
+    }
+  },
+  "total": 120,
+  "privacidad_casos": 10,
+  "errores": [
+    {
+      "id": "DER-014",
+      "modelo": "NLP",
+      "esperado": "Dermatología / Regular",
+      "propuesta": "Otra / Regular",
+      "motivo": "Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Cuenta con red de apoyo familiar y puede»."
+    },
+    {
+      "id": "DER-014",
+      "modelo": "Regla simple",
+      "esperado": "Dermatología / Regular",
+      "propuesta": "Otra / Urgente",
+      "motivo": "Coincidencia léxica. Texto: «manos, sin dolor ni sangrado. Se adjuntan los exámenes de laboratorio recientes, sin»."
+    },
+    {
+      "id": "DER-024",
+      "modelo": "NLP",
+      "esperado": "Traumatología / Preferente",
+      "propuesta": "Traumatología / Regular",
+      "motivo": "Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Derivación emitida por el equipo de atención primaria»."
+    },
+    {
+      "id": "DER-024",
+      "modelo": "Regla simple",
+      "esperado": "Traumatología / Preferente",
+      "propuesta": "Traumatología / Regular",
+      "motivo": "Coincidencia léxica. Texto: «y asiste a sus controles. Derivación emitida por el equipo de atención primaria»."
+    },
+    {
+      "id": "DER-028",
+      "modelo": "Regla simple",
+      "esperado": "Salud mental / Regular",
+      "propuesta": "Salud mental / Urgente",
+      "motivo": "Coincidencia léxica. Texto: «manejo, sin ideas de hacerse daño. Se conversó con la persona y acepta la»."
+    },
+    {
+      "id": "DER-036",
+      "modelo": "NLP",
+      "esperado": "Otra / Preferente",
+      "propuesta": "Gastroenterología / Preferente",
+      "motivo": "Síntomas persistentes o progresivos. Texto: «los últimos meses con dificultad leve para tragar; derivar a endocrinología. Cuenta con»."
+    },
+    {
+      "id": "DER-036",
+      "modelo": "Regla simple",
+      "esperado": "Otra / Preferente",
+      "propuesta": "Gastroenterología / Preferente",
+      "motivo": "Coincidencia léxica. Texto: «los últimos meses con dificultad leve para tragar; derivar a endocrinología. Cuenta con»."
+    },
+    {
+      "id": "DER-040",
+      "modelo": "NLP",
+      "esperado": "Cardiología / Urgente",
+      "propuesta": "Otra / Urgente",
+      "motivo": "Combinación de alarma de la guía. Texto: «atención primaria. Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con»."
+    },
+    {
+      "id": "DER-040",
+      "modelo": "Regla simple",
+      "esperado": "Cardiología / Urgente",
+      "propuesta": "Otra / Urgente",
+      "motivo": "Coincidencia léxica. Texto: «atención primaria. Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con»."
+    },
+    {
+      "id": "DER-042",
+      "modelo": "NLP",
+      "esperado": "Dermatología / Preferente",
+      "propuesta": "Dermatología / Revisión humana",
+      "motivo": "Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo. Vive con su familia y trabaja"
+    },
+    {
+      "id": "DER-042",
+      "modelo": "Regla simple",
+      "esperado": "Dermatología / Preferente",
+      "propuesta": "Dermatología / Regular",
+      "motivo": "Coincidencia léxica. Texto: «Derivación desde atención primaria. Psoriasis extensa que no responde al»."
+    },
+    {
+      "id": "DER-046",
+      "modelo": "NLP",
+      "esperado": "Cardiología / Preferente",
+      "propuesta": "Cardiología / Regular",
+      "motivo": "Contexto de control sin alarma afirmada. Texto: «cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado. Se conversó con la»."
+    },
+    {
+      "id": "DER-046",
+      "modelo": "Regla simple",
+      "esperado": "Cardiología / Preferente",
+      "propuesta": "Cardiología / Regular",
+      "motivo": "Coincidencia léxica. Texto: «cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado. Se conversó con la»."
+    },
+    {
+      "id": "DER-050",
+      "modelo": "NLP",
+      "esperado": "Salud mental / Urgente",
+      "propuesta": "Otra / Revisión humana",
+      "motivo": "Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. Refiere ideas de quitarse la vida con un plan definido para esta semana. Vive con su familia y trabaja en jornada"
+    },
+    {
+      "id": "DER-050",
+      "modelo": "Regla simple",
+      "esperado": "Salud mental / Urgente",
+      "propuesta": "Otra / Regular",
+      "motivo": "Coincidencia léxica. Texto: «Derivación desde atención primaria. Refiere ideas de quitarse la vida»."
+    },
+    {
+      "id": "DER-057",
+      "modelo": "Regla simple",
+      "esperado": "Cardiología / Regular",
+      "propuesta": "Cardiología / Urgente",
+      "motivo": "Coincidencia léxica. Texto: «a sus controles. Sin dolor de pecho ni falta de aire; control de rutina por»."
+    },
+    {
+      "id": "DER-058",
+      "modelo": "NLP",
+      "esperado": "Gastroenterología / Regular",
+      "propuesta": "Gastroenterología / Preferente",
+      "motivo": "Síntomas persistentes o progresivos. Texto: «dieta, sin vómitos ni baja de peso. Se solicita evaluación por el especialista según los»."
+    },
+    {
+      "id": "DER-058",
+      "modelo": "Regla simple",
+      "esperado": "Gastroenterología / Regular",
+      "propuesta": "Gastroenterología / Preferente",
+      "motivo": "Coincidencia léxica. Texto: «dieta, sin vómitos ni baja de peso. Se solicita evaluación por el especialista según los»."
+    },
+    {
+      "id": "DER-059",
+      "modelo": "Regla simple",
+      "esperado": "Cardiología / Regular",
+      "propuesta": "Cardiología / Urgente",
+      "motivo": "Coincidencia léxica. Texto: «hipertensión bien controlada, sin dolor torácico ni palpitaciones. Se registran peso y talla en»."
+    },
+    {
+      "id": "DER-074",
+      "modelo": "NLP",
+      "esperado": "Traumatología / Regular",
+      "propuesta": "Otra / Regular",
+      "motivo": "Contexto de control sin alarma afirmada. Texto: «y asiste a sus controles. Paciente en control en el centro de salud»."
+    },
+    {
+      "id": "DER-074",
+      "modelo": "Regla simple",
+      "esperado": "Traumatología / Regular",
+      "propuesta": "Otra / Regular",
+      "motivo": "Coincidencia léxica. Texto: «y asiste a sus controles. Paciente en control en el centro de salud»."
+    },
+    {
+      "id": "DER-081",
+      "modelo": "NLP",
+      "esperado": "Traumatología / Regular",
+      "propuesta": "Otra / Regular",
+      "motivo": "Contexto de control sin alarma afirmada. Texto: «desde atención primaria. Molestia leve de codo por trabajo con computador, mejora con»."
+    },
+    {
+      "id": "DER-081",
+      "modelo": "Regla simple",
+      "esperado": "Traumatología / Regular",
+      "propuesta": "Otra / Regular",
+      "motivo": "Coincidencia léxica. Texto: «desde atención primaria. Molestia leve de codo por trabajo con computador, mejora con»."
+    },
+    {
+      "id": "DER-085",
+      "modelo": "NLP",
+      "esperado": "Salud mental / Preferente",
+      "propuesta": "Otra / Regular",
+      "motivo": "Contexto de control sin alarma afirmada. Texto: «del centro. Paciente en control en el centro de salud familiar desde hace»."
+    },
+    {
+      "id": "DER-085",
+      "modelo": "Regla simple",
+      "esperado": "Salud mental / Preferente",
+      "propuesta": "Otra / Regular",
+      "motivo": "Coincidencia léxica. Texto: «del centro. Paciente en control en el centro de salud familiar desde hace»."
+    },
+    {
+      "id": "DER-087",
+      "modelo": "Regla simple",
+      "esperado": "Gastroenterología / Preferente",
+      "propuesta": "Gastroenterología / Urgente",
+      "motivo": "Coincidencia léxica. Texto: «en dos meses, sin sangrado. Toma sus medicamentos habituales según indicación y asiste»."
+    },
+    {
+      "id": "DER-089",
+      "modelo": "NLP",
+      "esperado": "Traumatología / Urgente",
+      "propuesta": "Traumatología / Revisión humana",
+      "motivo": "Posible alarma: requiere revisión. Texto: «primaria. Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la»."
+    },
+    {
+      "id": "DER-096",
+      "modelo": "NLP",
+      "esperado": "Traumatología / Preferente",
+      "propuesta": "Traumatología / Revisión humana",
+      "motivo": "Información insuficiente o ambigua. Texto: «Derivación desde atención primaria. Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza. No tiene alergias conocidas a medicamentos. Cuenta"
+    },
+    {
+      "id": "DER-096",
+      "modelo": "Regla simple",
+      "esperado": "Traumatología / Preferente",
+      "propuesta": "Traumatología / Urgente",
+      "motivo": "Coincidencia léxica. Texto: «hace cinco semanas, sin pérdida de fuerza. No tiene alergias conocidas a medicamentos. Cuenta con»."
+    },
+    {
+      "id": "DER-100",
+      "modelo": "NLP",
+      "esperado": "Cardiología / Preferente",
+      "propuesta": "Cardiología / Revisión humana",
+      "motivo": "Posible alarma: requiere revisión. Texto: «del centro. Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma»."
+    },
+    {
+      "id": "DER-100",
+      "modelo": "Regla simple",
+      "esperado": "Cardiología / Preferente",
+      "propuesta": "Cardiología / Urgente",
+      "motivo": "Coincidencia léxica. Texto: «del centro. Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma»."
+    },
+    {
+      "id": "DER-103",
+      "modelo": "Regla simple",
+      "esperado": "Salud mental / Preferente",
+      "propuesta": "Salud mental / Urgente",
+      "motivo": "Coincidencia léxica. Texto: «meses, sin ideas de hacerse daño, con dificultad para trabajar. Cuenta con red de»."
+    },
+    {
+      "id": "DER-106",
+      "modelo": "NLP",
+      "esperado": "Cardiología / Regular",
+      "propuesta": "Otra / Regular",
+      "motivo": "Contexto de control sin alarma afirmada. Texto: «desde atención primaria. Solicita certificado de aptitud para actividad física, sin síntomas. Se»."
+    },
+    {
+      "id": "DER-106",
+      "modelo": "Regla simple",
+      "esperado": "Cardiología / Regular",
+      "propuesta": "Otra / Regular",
+      "motivo": "Coincidencia léxica. Texto: «desde atención primaria. Solicita certificado de aptitud para actividad física, sin síntomas. Se»."
+    },
+    {
+      "id": "DER-109",
+      "modelo": "NLP",
+      "esperado": "Dermatología / Preferente",
+      "propuesta": "Dermatología / Regular",
+      "motivo": "Contexto de control sin alarma afirmada. Texto: «de tarde. Paciente en control en el centro de salud familiar desde hace»."
+    },
+    {
+      "id": "DER-109",
+      "modelo": "Regla simple",
+      "esperado": "Dermatología / Preferente",
+      "propuesta": "Dermatología / Urgente",
+      "motivo": "Coincidencia léxica. Texto: «los últimos meses, sin sangrado. Cuenta con red de apoyo familiar y puede»."
+    },
+    {
+      "id": "DER-117",
+      "modelo": "Regla simple",
+      "esperado": "Gastroenterología / Regular",
+      "propuesta": "Gastroenterología / Urgente",
+      "motivo": "Coincidencia léxica. Texto: «colon irritable estable, sin sangrado. Toma sus medicamentos habituales según indicación y asiste»."
+    },
+    {
+      "id": "DER-120",
+      "modelo": "NLP",
+      "esperado": "Cardiología / Preferente",
+      "propuesta": "Cardiología / Regular",
+      "motivo": "Contexto de control sin alarma afirmada. Texto: «170/100 en los últimos controles. Se solicita evaluación por el especialista según los»."
+    },
+    {
+      "id": "DER-120",
+      "modelo": "Regla simple",
+      "esperado": "Cardiología / Preferente",
+      "propuesta": "Cardiología / Regular",
+      "motivo": "Coincidencia léxica. Texto: «170/100 en los últimos controles. Se solicita evaluación por el especialista según los»."
+    }
+  ]
+}
